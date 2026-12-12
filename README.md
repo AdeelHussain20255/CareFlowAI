@@ -22,7 +22,7 @@ The project demonstrates data structures rather than machine learning: the "AI" 
 
 Course: Data Structures (CS-2105)  
 Term: Fall 2026  
-Instructor: Muhammad Saleem  
+Instructor: Mr. Muhammad Saleem  
 Semester: 3, Section C
 
 ### Project Team
